@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+*.zst
+*.br
+*.gz
+*.bz2
+*.xz
+*.tar.zst
+*.manifest.json
+*.dfc.json
+output/
+.streamlit/
